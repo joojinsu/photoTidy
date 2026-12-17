@@ -4,6 +4,25 @@
 
 ---
 
+## 실행 화면
+
+### 1. 폴더 분석 및 파일 목록·미리보기
+EXIF·동영상·RAW·파일명 날짜·Unix Timestamp를 통합 분석해 날짜 출처, 예상 경로, 중복 여부, 동반 파일(`.xmp` 등)과 썸네일 미리보기를 한눈에 확인합니다.
+
+![메인 분석 및 미리보기 화면](docs/images/main-analysis.png)
+
+### 2. 예상 폴더 구조 시뮬레이션
+정리 실행 전 연도/월/일 폴더별 생성 구조와 예상 파일 수·용량을 트리 뷰로 미리 검토할 수 있습니다.
+
+![폴더 구조 미리보기 화면](docs/images/folder-tree-preview.png)
+
+### 3. SQLite 작업 이력 조회 및 선택 복구(Undo)
+로컬 SQLite DB(`sort_history.db`)에 기록된 배치별·개별 파일 처리 내역을 검색/필터링하고, 특정 배치를 선택 복구하거나 CSV로 내보낼 수 있습니다.
+
+![작업 이력 다이얼로그 화면](docs/images/history-dialog.png)
+
+---
+
 ## 주요 기능
 
 ### 1. 정확한 촬영일 추출 우선순위
@@ -48,6 +67,11 @@ photoTidy/
 ├── requirements.txt            # 런타임 의존성
 ├── requirements-dev.txt        # 개발/테스트/빌드 전용 의존성
 ├── .env.example                # 환경 설정 템플릿
+├── docs/
+│   └── images/                 # README 실행 화면 스크린샷 (PNG)
+│       ├── main-analysis.png
+│       ├── folder-tree-preview.png
+│       └── history-dialog.png
 ├── src/
 │   ├── config.py               # .env 로드, 경로 폴백, RotatingFileHandler 로깅
 │   ├── models.py               # PhotoItem, FileOperationRecord, SortBatchRecord, UndoResult
