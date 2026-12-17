@@ -1,0 +1,4 @@
+# 개발·테스트·패키징 전용 의존성
+pytest==9.2.0
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.9
