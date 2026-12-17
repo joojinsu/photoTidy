@@ -41,7 +41,7 @@
 ## 프로젝트 구조
 
 ```text
-folder_sort/
+photoTidy/
 ├── main.py                     # 애플리케이션 진입점 (--health-check 지원)
 ├── PhotoTidy.spec              # PyInstaller 단일 .exe 빌드 설정
 ├── build.ps1                   # 테스트 -> 헬스체크 -> .exe 빌드 자동화 스크립트
